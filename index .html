@@ -1,0 +1,586 @@
+<!DOCTYPE html><html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AURELIA MOTORS — Bespoke Luxury Automotive Showroom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..900;1,9..40,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface": "#131313",
+            "on-tertiary-fixed-variant": "#27438a",
+            "error": "#ffb4ab",
+            "tertiary-fixed": "#dbe1ff",
+            "surface-tint": "#e9c349",
+            "surface-container-lowest": "#0e0e0e",
+            "on-primary-fixed": "#241a00",
+            "error-container": "#93000a",
+            "on-error-container": "#ffdad6",
+            "on-tertiary-fixed": "#00174b",
+            "inverse-on-surface": "#313030",
+            "surface-container": "#201f1f",
+            "on-secondary-fixed": "#241a00",
+            "on-error": "#690005",
+            "on-tertiary-container": "#254188",
+            "secondary": "#eac249",
+            "surface-container-low": "#1c1b1b",
+            "on-secondary": "#3d2f00",
+            "primary-fixed": "#ffe088",
+            "surface-dim": "#131313",
+            "primary-container": "#d4af37",
+            "on-surface-variant": "#d0c5af",
+            "secondary-fixed-dim": "#eac249",
+            "on-primary-container": "#554300",
+            "secondary-container": "#b08c10",
+            "on-primary": "#3c2f00",
+            "on-background": "#e5e2e1",
+            "on-secondary-fixed-variant": "#584400",
+            "tertiary-container": "#97b0ff",
+            "surface-variant": "#353534",
+            "tertiary-fixed-dim": "#b4c5ff",
+            "surface-container-highest": "#353534",
+            "tertiary": "#bfcdff",
+            "on-primary-fixed-variant": "#574500",
+            "surface-container-high": "#2a2a2a",
+            "outline": "#99907c",
+            "surface-bright": "#3a3939",
+            "primary-fixed-dim": "#e9c349",
+            "on-surface": "#e5e2e1",
+            "on-secondary-container": "#352800",
+            "inverse-primary": "#735c00",
+            "primary": "#f2ca50",
+            "on-tertiary": "#082b72",
+            "background": "#131313",
+            "outline-variant": "#4d4635",
+            "inverse-surface": "#e5e2e1",
+            "secondary-fixed": "#ffe08b"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-xl": "4rem",
+            "space-lg": "2rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "margin": "2rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Bodoni Moda"],
+            "title-md": ["DM Sans"],
+            "headline-sm": ["Bodoni Moda"],
+            "headline-lg-mobile": ["Bodoni Moda"],
+            "label-lg": ["DM Sans"],
+            "body-md": ["DM Sans"],
+            "title-lg": ["DM Sans"],
+            "headline-md": ["Bodoni Moda"],
+            "display-lg-mobile": ["Bodoni Moda"],
+            "body-sm": ["DM Sans"],
+            "body-lg": ["DM Sans"],
+            "display-lg": ["Bodoni Moda"],
+            "label-sm": ["DM Sans"]
+          },
+          "fontSize": {
+            "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.12em", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "display-lg-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.14em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .luxury-card-transition {
+      transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1), border-color 300ms cubic-bezier(0.22, 1, 0.36, 1), background-color 300ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary">
+<!-- 1. Navigation Bar -->
+<header class="sticky top-0 w-full z-50 bg-surface/90 dark:bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 dark:border-outline-variant/30">
+<div class="flex justify-between items-center w-full max-w-[1440px] mx-auto px-margin py-space-md">
+<a class="font-headline-sm tracking-widest text-on-surface dark:text-on-surface uppercase text-base sm:text-headline-sm inline-flex items-center gap-3" href="#home"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA6MNL0hk7uNivwPzN_YWGKxm_h42wjyPPkCQc2R5ljNx2Ll__xDMubi9kwtqtHcTptHlDVTMlyBAn6nbWXCGzi6W7vYM_0e6ghwFqK4MSeZTH3f4kaH1gkUXTQCmsc2bmMi8Qxqhu7vwkl4uPnhOm9j_AMdCUoVAYwoqb_Sb46U1yYGTcY-0K1NvgJHGKHw0T2rnXCkwTezLW9XSg6wOAL2U4rGsteX1I36OIgwoYUnQ" alt="My Car Showroom Logo" class="h-9 w-auto rounded-sm">MY CAR SHOWROOM</a>
+<nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+<a class="font-label-lg text-label-lg text-primary dark:text-primary border-b border-primary dark:border-primary pb-1 hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#inventory">Inventory</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#categories">Categories</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#services">Services</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#about">About</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="sm:inline-flex items-center justify-center bg-primary-container text-on-primary font-label-lg text-label-lg uppercase px-6 py-2.5 rounded hover:bg-primary transition-all duration-200 active:scale-95 inline-flex" href="#book-now">
+          Book Now
+        </a>
+<button aria-label="Toggle Menu" class="md:hidden text-on-surface hover:text-primary transition-colors p-2" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden md:hidden bg-surface-container-low border-t border-outline-variant/30 px-margin py-space-md" id="mobile-menu">
+<nav class="flex flex-col gap-4">
+<a class="font-label-lg text-label-lg text-primary py-1" href="#inventory">Inventory</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-1" href="#categories">Categories</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-1" href="#services">Services</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-1" href="#about">About</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-1" href="#contact">Contact</a>
+<a class="inline-flex items-center justify-center bg-primary-container text-on-primary font-label-lg text-label-lg uppercase px-6 py-3 rounded mt-2" href="#book-now">
+          Book Now
+        </a>
+</nav>
+</div>
+</header>
+<main>
+<!-- 2. Hero Section -->
+<section class="relative flex items-center overflow-hidden bg-surface-container-lowest min-h-[640px] md:min-h-[901px]" id="home">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover object-center opacity-75" data-alt="A dramatic, low-angle studio photograph of a sleek matte obsidian black luxury hypercar parked in a minimalist architectural gallery. Soft directional overhead lighting highlights the sculpted aerodynamic carbon-fiber bodywork and brushed champagne gold brake calipers. The background is deep charcoal and obsidian with subtle warm reflections on the polished concrete floor, evoking quiet authority and editorial luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUij68wy8N4uEwCTTPlcqu_IlfBWTB91VSeyq3Ys3xtjGR-qa8J4GSmpP1o7M954-tLn1t2HOvdf30-t6DccvYtsKnn98Ar7t4P0Es6wMyQYu3D2gdTlu8oz3Wm06rl897KIo3cYxzWTvL8aB4n5k5oa83fu_h2eaCH2H66-iMTkymaI6mY7WpMeCO2eZ2FB-MDZAJEg645ZHWE5CK3IDljG-KVMA5T-FF-Uj4pNi2">
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-surface-container-lowest/80 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface-container-lowest/40"></div>
+</div>
+<div class="relative z-10 w-full max-w-[1440px] mx-auto px-margin py-space-xl">
+<div class="max-w-2xl">
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4">Bespoke Automotive Curation</p>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6">
+            Find Your Dream Car
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl">
+            An exclusive private gallery of rare grand tourers, coachbuilt exotics, and modern electric flagships—curated for discerning collectors.
+          </p>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center justify-center bg-primary-container text-on-primary font-label-lg text-label-lg uppercase px-8 py-4 rounded hover:bg-primary transition-all duration-200" href="#inventory">
+              Explore Cars
+            </a>
+<a class="inline-flex items-center justify-center border border-primary-container/60 text-on-surface font-label-lg text-label-lg uppercase px-8 py-4 rounded hover:bg-primary-container/10 hover:border-primary transition-all duration-200" href="#book-now">
+              Book Now
+            </a>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Our Cars -->
+<section class="py-space-xl bg-surface" id="inventory">
+<div class="w-full max-w-[1440px] mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<p class="font-label-sm text-label-sm text-primary uppercase mb-2">The Collection</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Our Curated Vehicles
+            </h2>
+</div>
+<div class="flex flex-wrap gap-2" id="inventory-filters">
+<button class="filter-chip px-4 py-2 rounded border border-primary text-primary bg-surface-container-low font-label-sm text-label-sm uppercase transition-colors" data-filter="all" type="button">All</button>
+<button class="filter-chip px-4 py-2 rounded border border-outline-variant/40 text-on-surface-variant bg-surface-container-low font-label-sm text-label-sm uppercase hover:border-primary hover:text-primary transition-colors" data-filter="v12" type="button">V12</button>
+<button class="filter-chip px-4 py-2 rounded border border-outline-variant/40 text-on-surface-variant bg-surface-container-low font-label-sm text-label-sm uppercase hover:border-primary hover:text-primary transition-colors" data-filter="v8" type="button">Twin-Turbo V8</button>
+<button class="filter-chip px-4 py-2 rounded border border-outline-variant/40 text-on-surface-variant bg-surface-container-low font-label-sm text-label-sm uppercase hover:border-primary hover:text-primary transition-colors" data-filter="electric" type="button">Electric</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Car Card 1 -->
+<article class="car-card group bg-surface-container-low border border-outline-variant/40 hover:border-primary/70 hover:bg-surface-container rounded-xl overflow-hidden luxury-card-transition" data-engine="v12">
+<div class="aspect-video overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A three-quarter front view of a bespoke metallic obsidian black Italian V12 grand tourer coupe inside a dark minimalist showroom. Warm champagne gold rim lighting traces the sculpted hood and aerodynamic side vents against a deep charcoal background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9QrxH41ya0dF813rhM1wPfO8pGN8Knzcrnt0VCoWVMcIRY3t6ztLcw4JrkO__VqQglE38OGc7Vp2EQtLm40GchXLtemrCJlJP62-sARN6UNCLX6A6hlopWXBExly1rF0OSK2rBZ-PJYOxm_HElXFIoljoJHfmiDnvCvr0C2Tp1-Wr5UwCqYIu0NO3AqHmIfWuVwKvT1JsN2B5oR9jyr1jxxRAoCs3fC0xAvwSv_TM" alt="Ferrari 12Cilindri">
+</div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between mb-2"><span class="font-label-sm text-label-sm text-primary uppercase">2025 • IN SHOWROOM</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase">6.5L NATURALLY ASPIRATED V12</span></div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Ferrari 12Cilindri</h3>
+<div class="grid grid-cols-3 gap-2 py-4 border-y border-outline-variant/30 mb-6">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Power</p>
+<p class="font-title-md text-title-md text-on-surface">819 HP</p>
+</div>
+<div class="border-l border-outline-variant/30 pl-3">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">0–60 mph</p>
+<p class="font-title-md text-title-md text-on-surface">2.9 s</p>
+</div>
+<div class="border-l border-outline-variant/30 pl-3">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Price</p>
+<p class="font-title-md text-title-md text-primary">$465,000</p>
+</div>
+</div>
+<a class="inline-flex items-center justify-center w-full border border-primary-container/50 text-on-surface font-label-lg text-label-lg uppercase py-3 rounded hover:bg-primary-container hover:text-on-primary transition-colors duration-200" href="#book-now">
+                View Details
+              </a>
+</div>
+</article>
+<!-- Car Card 2 -->
+<article class="car-card group bg-surface-container-low border border-outline-variant/40 hover:border-primary/70 hover:bg-surface-container rounded-xl overflow-hidden luxury-card-transition" data-engine="v8">
+<div class="aspect-video overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek British luxury grand touring coupe finished in satin anthracite grey with champagne gold brake calipers, photographed in a dark architectural gallery with soft overhead spotlights and subtle floor reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjg0XYzN1rOlqDyvICdJzguQnzq3rd0KXbmALk7_mMbvdMILbu2Vg7BKOfL_3nIOwxHGX9q80pXcKmkKkX40EJmi7O8QLzYNy_PdRY60YdrBl5qQkSJKuMrgkXjZJo9nGlAW9axAqVbjngyeyHHYHi8Icycx3actpIGYTQxBWIXqx5P2jeKVrAM1S2-d9yaAXjUS07-NmxxiqQtBdFsQ9efCG0UIy11QxzHMTq7M4c" alt="Aston Martin Vantage">
+</div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between mb-2"><span class="font-label-sm text-label-sm text-primary uppercase">2025 • BESPOKE ORDER</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase">4.0L TWIN-TURBO V8</span></div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Aston Martin Vantage</h3>
+<div class="grid grid-cols-3 gap-2 py-4 border-y border-outline-variant/30 mb-6">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Power</p>
+<p class="font-title-md text-title-md text-on-surface">656 HP</p>
+</div>
+<div class="border-l border-outline-variant/30 pl-3">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">0–60 mph</p>
+<p class="font-title-md text-title-md text-on-surface">3.4 s</p>
+</div>
+<div class="border-l border-outline-variant/30 pl-3">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Price</p>
+<p class="font-title-md text-title-md text-primary">$218,500</p>
+</div>
+</div>
+<a class="inline-flex items-center justify-center w-full border border-primary-container/50 text-on-surface font-label-lg text-label-lg uppercase py-3 rounded hover:bg-primary-container hover:text-on-primary transition-colors duration-200" href="#book-now">
+                View Details
+              </a>
+</div>
+</article>
+<!-- Car Card 3 -->
+<article class="car-card group bg-surface-container-low border border-outline-variant/40 hover:border-primary/70 hover:bg-surface-container rounded-xl overflow-hidden luxury-card-transition" data-engine="electric">
+<div class="aspect-video overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An ultra-luxury electric fastback coupe in deep obsidian black with brushed gold trim accents, positioned in a minimalist dark gallery with dramatic chiaroscuro lighting and refined reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHmxgwcn3crpnlwjOzCZt1omGIGgfKMAalNnYo414taroi2r8d_7h-lV224uuJIoi3q8XgTtEU-Re-sCEFbKlmVMfmnjlQj1F_5cAcaT4D-o43c90YVcSmlY_YkqYvKbdGDK6i1-SDXNorA0O0EiCuHhjI9-UQJVWQodacaXLIHysK87VbIx2Z_2MlVQFuVA7hrLAIiFUT1Xb-ZAnTvUsAsNqKIIFhXBt9r4RDpaaL" alt="Rolls-Royce Spectre">
+</div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between mb-2"><span class="font-label-sm text-label-sm text-primary uppercase">2025 • IN SHOWROOM</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase">DUAL-MOTOR AWD ELECTRIC</span></div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Rolls-Royce Spectre</h3>
+<div class="grid grid-cols-3 gap-2 py-4 border-y border-outline-variant/30 mb-6">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Power</p>
+<p class="font-title-md text-title-md text-on-surface">577 HP</p>
+</div>
+<div class="border-l border-outline-variant/30 pl-3">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">0–60 mph</p>
+<p class="font-title-md text-title-md text-on-surface">4.4 s</p>
+</div>
+<div class="border-l border-outline-variant/30 pl-3">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Price</p>
+<p class="font-title-md text-title-md text-primary">$422,750</p>
+</div>
+</div>
+<a class="inline-flex items-center justify-center w-full border border-primary-container/50 text-on-surface font-label-lg text-label-lg uppercase py-3 rounded hover:bg-primary-container hover:text-on-primary transition-colors duration-200" href="#book-now">
+                View Details
+              </a>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 4. Car Categories -->
+<section class="py-space-xl bg-surface-container-lowest border-y border-outline-variant/20" id="categories">
+<div class="w-full max-w-[1440px] mx-auto px-margin">
+<div class="mb-12">
+<p class="font-label-sm text-label-sm text-primary uppercase mb-2">Browse By Silhouette</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Vehicle Categories
+          </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter">
+<a class="group p-space-lg bg-surface-container-low border border-outline-variant/30 hover:border-primary rounded-xl luxury-card-transition flex flex-col justify-between min-h-[180px]" href="#inventory">
+<span class="material-symbols-outlined text-primary text-3xl">speed</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Sports Cars</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Track-bred precision</p>
+</div>
+</a>
+<a class="group p-space-lg bg-surface-container-low border border-outline-variant/30 hover:border-primary rounded-xl luxury-card-transition flex flex-col justify-between min-h-[180px]" href="#inventory">
+<span class="material-symbols-outlined text-primary text-3xl">diamond</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Luxury Cars</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Coachbuilt opulence</p>
+</div>
+</a>
+<a class="group p-space-lg bg-surface-container-low border border-outline-variant/30 hover:border-primary rounded-xl luxury-card-transition flex flex-col justify-between min-h-[180px]" href="#inventory">
+<span class="material-symbols-outlined text-primary text-3xl">directions_car</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">SUVs</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Commanding presence</p>
+</div>
+</a>
+<a class="group p-space-lg bg-surface-container-low border border-outline-variant/30 hover:border-primary rounded-xl luxury-card-transition flex flex-col justify-between min-h-[180px]" href="#inventory">
+<span class="material-symbols-outlined text-primary text-3xl">airline_seat_recline_extra</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Sedans</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Executive refinement</p>
+</div>
+</a>
+<a class="group p-space-lg bg-surface-container-low border border-outline-variant/30 hover:border-primary rounded-xl luxury-card-transition flex flex-col justify-between min-h-[180px]" href="#inventory">
+<span class="material-symbols-outlined text-primary text-3xl">bolt</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Electric Cars</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Silent performance</p>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- 5. About Us -->
+<section class="py-space-xl bg-surface" id="about">
+<div class="w-full max-w-[1440px] mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6">
+<div class="aspect-[4/3] rounded-xl overflow-hidden border border-outline-variant/40 bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Interior of an ultra-luxury private automotive showroom with dark obsidian marble floors, warm recessed champagne gold architectural lighting, and bespoke exotic cars displayed like museum sculptures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh7wCsWurTZtigOolovleV6kktHKPVqT1MJuNm4tRXsDp9JvjKDJRm8ptDkA3onwVUo-3dDFGcuPOygVpJaK08v9A2ajKEY40x9egru_ZMnccrVXyCgPZ9AmcxcrMW-gxCYAu8hV6GN_zLSYc_khf1Z8QtHfb8xaVpDJd6QM5SMqE_5UPRh4gaEE0S3QhtR7DnEbvqoLVTE-NGKbBf5lvB9EJdq63ueYOK-GcDDcP8">
+</div>
+</div>
+<div class="lg:col-span-6">
+<p class="font-label-sm text-label-sm text-primary uppercase mb-3">About My Car Showroom</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-6">
+              25+ Years of Automotive Excellence
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+              Founded for collectors who view the automobile as kinetic sculpture, Aurelia Motors pairs museum-grade provenance with white-glove concierge acquisition.
+            </p>
+<div class="space-y-4 border-t border-outline-variant/30 pt-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">verified</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Certified Provenance</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Every vehicle undergoes a 200-point mechanical and historical authentication.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">concierge</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Bespoke Concierge</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dedicated specialists managing global enclosed transport and custom specifications.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">visibility</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Private Viewings</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">After-hours gallery appointments tailored to your schedule in complete discretion.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Services -->
+<section class="py-space-xl bg-surface-container-lowest border-y border-outline-variant/20" id="services">
+<div class="w-full max-w-[1440px] mx-auto px-margin">
+<div class="mb-12">
+<p class="font-label-sm text-label-sm text-primary uppercase mb-2">Client Privileges</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Bespoke Services
+          </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="p-space-lg bg-surface-container-low border border-outline-variant/30 hover:border-primary/60 rounded-xl luxury-card-transition">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">handshake</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Car Buying &amp; Selling</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Discreet acquisition, consignment, and global sourcing of rare collector vehicles.</p>
+</div>
+<div class="p-space-lg bg-surface-container-low border border-outline-variant/30 hover:border-primary/60 rounded-xl luxury-card-transition">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">account_balance</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Car Financing</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tailored lease structures and private wealth asset financing solutions.</p>
+</div>
+<div class="p-space-lg bg-surface-container-low border border-outline-variant/30 hover:border-primary/60 rounded-xl luxury-card-transition">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">build</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Car Maintenance</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Factory-certified master technicians, climate-controlled storage, and detailing.</p>
+</div>
+<div class="p-space-lg bg-surface-container-low border border-outline-variant/30 hover:border-primary/60 rounded-xl luxury-card-transition">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">key</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Test Drive Booking</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Private road or track-day experiences arranged at your convenience.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Customer Form -->
+<section class="py-space-xl bg-surface" id="book-now">
+<div class="w-full max-w-[1440px] mx-auto px-margin">
+<div class="max-w-3xl mx-auto bg-surface-container-low border border-outline-variant/40 rounded-xl p-space-lg md:p-12">
+<div class="text-center mb-10">
+<p class="font-label-sm text-label-sm text-primary uppercase mb-2">Private Inquiry</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-3">
+              Reserve Your Viewing
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Connect with our senior specialists to arrange a private showroom appointment or test drive.
+            </p>
+</div>
+<form class="space-y-6" id="inquiry-form">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant uppercase mb-2" for="full-name">Full Name</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/50 focus:border-primary focus:ring-0 rounded px-4 py-3 text-on-surface placeholder:text-on-surface-variant/50 font-body-md text-body-md transition-colors" id="full-name" placeholder="Alexander Vance" required="" type="text">
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant uppercase mb-2" for="email">Email Address</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/50 focus:border-primary focus:ring-0 rounded px-4 py-3 text-on-surface placeholder:text-on-surface-variant/50 font-body-md text-body-md transition-colors" id="email" placeholder="alexander@vance.com" required="" type="email">
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant uppercase mb-2" for="phone">Phone Number</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/50 focus:border-primary focus:ring-0 rounded px-4 py-3 text-on-surface placeholder:text-on-surface-variant/50 font-body-md text-body-md transition-colors" id="phone" placeholder="+1 (310) 555-0192" required="" type="tel">
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant uppercase mb-2" for="select-car">Select Car</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant/50 focus:border-primary focus:ring-0 rounded px-4 py-3 text-on-surface font-body-md text-body-md transition-colors" id="select-car">
+<option value="Ferrari 12Cilindri">2025 Ferrari 12Cilindri</option>
+<option value="Aston Martin Vantage">2025 Aston Martin Vantage</option>
+<option value="Rolls-Royce Spectre">2025 Rolls-Royce Spectre</option>
+<option value="General Inquiry">General Showroom Inquiry</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant uppercase mb-2" for="message">Message</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant/50 focus:border-primary focus:ring-0 rounded px-4 py-3 text-on-surface placeholder:text-on-surface-variant/50 font-body-md text-body-md transition-colors" id="message" placeholder="Preferred viewing date, trade-in details, or bespoke specification requests..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary-container text-on-primary font-label-lg text-label-lg uppercase py-4 rounded hover:bg-primary transition-colors duration-200" type="submit">
+              Submit Inquiry
+            </button>
+<p class="hidden text-center font-body-sm text-body-sm text-primary pt-2" id="form-feedback">
+              Thank you. Our concierge team will contact you shortly.
+            </p>
+</form>
+</div>
+</div>
+</section>
+<!-- 8. Contact Us -->
+<section class="py-space-xl bg-surface-container-lowest border-t border-outline-variant/20" id="contact">
+<div class="w-full max-w-[1440px] mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-5 space-y-8">
+<div>
+<p class="font-label-sm text-label-sm text-primary uppercase mb-2">Visit The Gallery</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+                Contact Us
+              </h2>
+</div>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Showroom Address</p>
+<p class="font-title-md text-title-md text-on-surface">420 Rue du Rhône, 1204 Geneva, Switzerland</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">call</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Phone Number</p>
+<p class="font-title-md text-title-md text-on-surface">+41 22 555 0148</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">mail</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Email Address</p>
+<p class="font-title-md text-title-md text-on-surface">concierge@mycarshowroom.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7">
+<div class="relative rounded-xl overflow-hidden border border-outline-variant/40 bg-surface-container-low aspect-[16/9]">
+<img class="w-full h-full object-cover opacity-85" data-alt="A dark-themed architectural map preview of central Geneva, Switzerland along Rue du Rhône and Lake Geneva, rendered in deep obsidian and charcoal tones with subtle champagne gold street lines and a glowing gold location pin." data-location="Geneva, Switzerland" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbUx8zvnHF-HGs9wT-p0L4X8o2hxoHmxXhW9jxLYML_wRbB3bfhL0Vjg1Dlywl0x3_v0nJkFN8SQ8VzNPowcVzyRvrZ_7l0WQ8p3kmKKI8cdFxTqcoBKEHuBPfi26oO6TTA7xmfo56VEVW67OrUUCzPk0yNSK6GnJZdG2eYRkKGyfmGxLl_o0AT79KPHqWWMmJYhAV5n2HH4prTvpC_2bDjTmr8VdMpLhXaWy10nrG">
+<div class="absolute bottom-4 left-4 right-4 sm:right-auto bg-surface-container-lowest/90 backdrop-blur-md border border-primary/40 rounded-lg px-5 py-3 flex items-center justify-between gap-4">
+<div>
+<p class="font-label-sm text-label-sm text-primary uppercase">My Car Showroom Flagship</p>
+<p class="font-body-sm text-body-sm text-on-surface">Private Valet Parking Available</p>
+</div>
+<span class="material-symbols-outlined text-primary">north_east</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 9. Footer -->
+<footer class="docked w-full bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/30 dark:border-outline-variant/30">
+<div class="w-full max-w-[1440px] mx-auto px-margin py-space-xl flex flex-col md:flex-row justify-between items-center gap-gutter">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-headline-sm text-headline-sm tracking-widest text-on-surface dark:text-on-surface uppercase inline-flex items-center gap-3"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA6MNL0hk7uNivwPzN_YWGKxm_h42wjyPPkCQc2R5ljNx2Ll__xDMubi9kwtqtHcTptHlDVTMlyBAn6nbWXCGzi6W7vYM_0e6ghwFqK4MSeZTH3f4kaH1gkUXTQCmsc2bmMi8Qxqhu7vwkl4uPnhOm9j_AMdCUoVAYwoqb_Sb46U1yYGTcY-0K1NvgJHGKHw0T2rnXCkwTezLW9XSg6wOAL2U4rGsteX1I36OIgwoYUnQ" alt="My Car Showroom Logo" class="h-9 w-auto rounded-sm">MY CAR SHOWROOM</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2025 My Car Showroom. All rights reserved.</p>
+</div>
+<nav aria-label="Footer Navigation" class="flex flex-wrap justify-center gap-6">
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#inventory">Inventory</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#categories">Categories</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#services">Services</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#about">About Us</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#contact">Contact</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#home">Privacy Policy</a>
+</nav>
+<div class="flex items-center gap-4">
+<a aria-label="Instagram" class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contact">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+<a aria-label="Share" class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contact">
+<span class="material-symbols-outlined">public</span>
+</a>
+</div>
+</div>
+</footer>
+<script>
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn?.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Inventory filter chips
+    const filterChips = document.querySelectorAll('.filter-chip');
+    const carCards = document.querySelectorAll('.car-card');
+    filterChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        filterChips.forEach(c => {
+          c.classList.remove('border-primary', 'text-primary');
+          c.classList.add('border-outline-variant/40', 'text-on-surface-variant');
+        });
+        chip.classList.remove('border-outline-variant/40', 'text-on-surface-variant');
+        chip.classList.add('border-primary', 'text-primary');
+
+        const filter = chip.getAttribute('data-filter');
+        carCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-engine') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Inquiry form submission feedback
+    const inquiryForm = document.getElementById('inquiry-form');
+    const formFeedback = document.getElementById('form-feedback');
+    inquiryForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formFeedback.classList.remove('hidden');
+      inquiryForm.reset();
+    });
+  </script>
+
+
+
+
+</body></html>
